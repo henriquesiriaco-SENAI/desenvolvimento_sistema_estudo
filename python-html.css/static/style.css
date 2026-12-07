@@ -1,0 +1,39 @@
+/* ZERAR AS CONFIGURAÇÕES */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: pink;
+}
+
+body{
+    /*ORGANIZAR IMAGEM*/
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index{
+    background-image: url(./img/bg-index.jpg);
+}
+
+.body-sobre{
+    background-image: url(img/bg-sobre.jpg);
+}
+
+.body-servicos{
+    background-image: url(img/bg-servicos.jpg);
+}
+/*muda somente o parágrafo */
+
+p{
+    font-size: 14px;
+    color: red;
+}
+
