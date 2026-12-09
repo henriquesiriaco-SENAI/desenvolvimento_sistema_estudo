@@ -1,0 +1,78 @@
+/* RESET DO NAVEGADOR */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+h1{
+    text-align: center;
+    margin: 10px;
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+img{
+    display: flex;
+    max-width:  50%;
+    margin:  5px auto;
+}
+
+p{
+    text-align: center;
+    font-size: 25px;
+    color: rgb(247, 31, 31);
+}
+
+
+footer{
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+.body-index{
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index{
+    background-image: url(../static/img/carlos.jpg);
+}
+
+.body-produtos{
+    background-image: url(../static/img/vendido.jpg);
+}
+
+.body-servicos{
+    background-image: url(../static/img/atendendo.webp);
+}
+
+.body-sobre{
+    background-image: url(../static/img/sobre.jpg);
+}
+
+body{
+    /*ORGANIZAR IMAGEM*/
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-produtos img {
+    display: flex;
+    max-width:  25%;
+    margin:  5px auto;
+}
+
